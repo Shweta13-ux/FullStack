@@ -1,0 +1,278 @@
+/* General Styling */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(120deg, #e9f7ef 0%, #fceabb 100%);
+  min-height: 100vh;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #4caf50 60%, #81c784 100%);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 4px 16px rgba(76,175,80,0.08);
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  border: 2px solid #fff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar ul li a:hover {
+  background: #fff;
+  color: #75afd1;
+  text-decoration: none;
+}
+
+/* Page Header */
+.page-header {
+  text-align: center;
+  font-size: 2.5rem;
+  padding: 36px 0 18px 0;
+  color: #333;
+  letter-spacing: 2px;
+  font-family: 'Segoe Script', cursive, Arial, sans-serif;
+  text-shadow: 0 2px 8px #fceabb88;
+}
+
+/* Product List */
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 32px 20px 20px 20px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: linear-gradient(120deg, #fff 80%, #fceabb 100%);
+  padding: 24px 18px 18px 18px;
+  border: 1px solid #e0e0e0;
+  border-radius: 18px;
+  text-align: center;
+  width: 260px;
+  box-shadow: 0 6px 18px rgba(76,175,80,0.10);
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 32px rgba(76,175,80,0.18);
+  z-index: 2;
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px #e9f7ef88;
+}
+
+.product-card h3 {
+  font-size: 1.3rem;
+  color: #333;
+  margin: 10px 0 6px 0;
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 16px;
+}
+
+.product-card .add-to-cart {
+  background: linear-gradient(90deg, #4caf50 60%, #81c784 100%);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  cursor: pointer;
+  border-radius: 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #4caf5044;
+  transition: background 0.2s, transform 0.2s;
+  outline: none;
+}
+
+.product-card .add-to-cart:hover {
+  background: linear-gradient(90deg, #ec61b2 60%, #f0f3f0 100%);
+  transform: scale(1.08);
+}
+
+/* Creative Product Page Styles */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(120deg, #e9f7ef 0%, #fceabb 100%);
+  min-height: 100vh;
+}
+
+.glass-navbar {
+  background: rgba(255,255,255,0.18);
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+  backdrop-filter: blur(10px);
+  border-bottom: 1.5px solid rgba(255,255,255,0.18);
+}
+
+.logo-text {
+  color: #cf6db2;
+  font-family: 'Segoe Script', cursive, Arial, sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #fff8;
+}
+
+.page-header, .creative-header {
+  text-align: center;
+  font-size: 2.5rem;
+  padding: 36px 0 18px 0;
+  color: #c21520;
+  letter-spacing: 2px;
+  font-family: 'Segoe Script', cursive, Arial, sans-serif;
+  text-shadow: 0 2px 8px #fceabb88;
+  background: rgba(255,255,255,0.18);
+  border-radius: 18px;
+  margin: 30px 10vw 0 10vw;
+}
+
+.creative-product-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 10vw 40px 10vw;
+  flex-wrap: wrap;
+}
+
+.creative-card {
+  background: rgba(255,255,255,0.35);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+  backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255,255,255,0.18);
+  padding: 32px 24px 24px 24px;
+  text-align: center;
+  width: 270px;
+  margin: 0 10px 30px 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  animation: fadeInUp 1.2s cubic-bezier(.23,1.01,.32,1) both;
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(60px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.creative-card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 16px 40px rgba(76,175,80,0.18);
+  z-index: 2;
+}
+
+.creative-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 8px #e9f7ef88;
+}
+
+.creative-card h3 {
+  font-size: 1.3rem;
+  color: #333;
+  margin: 10px 0 6px 0;
+}
+
+.creative-card p {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 16px;
+}
+
+.creative-btn {
+  background: linear-gradient(90deg, #4caf50 60%, #fceabb 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  cursor: pointer;
+  border-radius: 24px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #4caf5044;
+  transition: background 0.2s, transform 0.2s;
+  outline: none;
+  margin-top: 10px;
+}
+
+.creative-btn:hover {
+  background: linear-gradient(90deg, #da72ab 60%, #fceabb 100%);
+  color: #333;
+  transform: scale(1.08);
+}
+
+.footer {
+  text-align: center;
+  padding: 18px;
+  background: linear-gradient(90deg, #333 60%, #4caf50 100%);
+  color: white;
+  border-radius: 18px 18px 0 0;
+  margin-top: 0;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 900px) {
+  .creative-product-list {
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px 4vw;
+  }
+  .creative-card {
+    width: 95vw;
+    padding: 24px 10vw;
+  }
+  .page-header, .creative-header {
+    font-size: 1.5rem;
+    margin: 20px 2vw 0 2vw;
+  }
+}

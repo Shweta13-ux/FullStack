@@ -1,0 +1,176 @@
+/* Home Page Specific Styles */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #c5bbfc 0%, #f80091 100%);
+    color: #333;
+    min-height: 100vh;
+  }
+  
+  .glass-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    z-index: 10;
+    background: rgba(255,255,255,0.18);
+    box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+    backdrop-filter: blur(10px);
+    border-bottom: 1.5px solid rgba(255,255,255,0.18);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+  }
+  
+  .navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .logo-img {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    border: 2px solid #fff;
+  }
+  
+  .logo-text {
+    color: #f8001d;
+    font-family: 'Segoe Script', cursive, Arial, sans-serif;
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px #fff8;
+  }
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar ul li a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1.15rem;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.12);
+    transition: background 0.2s, color 0.2s;
+  }
+  
+  .navbar ul li a:hover {
+    background: #f8290003;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .fullscreen-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none !important;
+    position: relative;
+    padding-top: 90px;
+  }
+  
+  .glass-card {
+    background: rgba(255,255,255,0.35);
+    border-radius: 32px;
+    box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+    backdrop-filter: blur(12px);
+    border: 1.5px solid rgba(255,255,255,0.18);
+    padding: 60px 48px 48px 48px;
+    text-align: center;
+    max-width: 480px;
+    margin: 0 20px;
+    animation: fadeInUp 1.2s cubic-bezier(.23,1.01,.32,1) both;
+  }
+  
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(60px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  
+  .hero-title {
+    font-size: 2.8rem;
+    color: #333;
+    margin-bottom: 18px;
+    font-family: 'Segoe Script', cursive, Arial, sans-serif;
+    letter-spacing: 2px;
+    animation: textPop 1.2s cubic-bezier(.23,1.01,.32,1) both;
+  }
+  
+  @keyframes textPop {
+    0% { opacity: 0; transform: scale(0.8); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  
+  .highlight {
+    color: #141311;
+    text-shadow: 0 2px 8px #fff8;
+  }
+  
+  .hero-desc {
+    font-size: 1.25rem;
+    color: #555;
+    margin-bottom: 32px;
+    animation: fadeInUp 1.6s cubic-bezier(.23,1.01,.32,1) both;
+  }
+  
+  .cta-button, .glass-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #e2e983 60%, #edede3 100%);
+    color: #0d0c0c;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 14px 38px;
+    border: none;
+    border-radius: 32px;
+    box-shadow: 0 2px 8px #f84a0044;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+    outline: none;
+    margin-top: 10px;
+  }
+  
+  .cta-button:hover, .glass-btn:hover {
+    background: linear-gradient(90deg, #fceabb 60%, #f8b500 100%);
+    color: #333;
+    transform: scale(1.08);
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 18px;
+    background: linear-gradient(90deg, #333 60%, #f8b500 100%);
+    color: white;
+    border-radius: 18px 18px 0 0;
+    margin-top: 0;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+  }
+  
+  @media (max-width: 900px) {
+    .glass-card {
+      padding: 32px 10vw;
+      max-width: 95vw;
+    }
+    .glass-navbar {
+      padding: 12px 10px;
+    }
+    .hero-title {
+      font-size: 2rem;
+    }
+  }

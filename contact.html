@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - MyShop</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="Logo.jpg" alt="MyShop Logo" class="logo-img">
+      <span class="logo-text">MyShop</span>
+    </div>
+    <ul>
+      <li><a href="main1.html">Home</a></li>
+      <li><a href="product.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">Contact Us</header>
+
+  <div class="contact-container creative-contact">
+    <div class="contact-card">
+      <h2>We'd Love to Hear From You!</h2>
+      <form action="/submit-contact" method="POST">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+        <button type="submit" class="creative-btn">Submit</button>
+      </form>
+    </div>
+    <div class="contact-image">
+      <img src="Cosmetic.jpg" alt="Contact MyShop">
+    </div>
+  </div>
+
+  <footer class="footer">&copy; 2025 MyShop. All Rights Reserved.</footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products - MyShop</title>
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+  <nav class="navbar glass-navbar">
+    <div class="logo">
+      <img src="Logo.jpg" alt="MyShop Logo" class="logo-img">
+      <span class="logo-text">MyShop</span>
+    </div>
+    <ul>
+      <li><a href="main1.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero-products" style="background: linear-gradient(120deg, #fceabb 0%, #f8b500 100%), url('Bag.jpg') center/cover no-repeat; padding: 60px 20px 40px 20px; border-radius: 0 0 40px 40px; box-shadow: 0 8px 32px 0 rgba(31,38,135,0.10); text-align: center;">
+    <h1 class="hero-title" style="font-size:2.5rem; font-weight:bold; color:#4caf50; margin-bottom:10px;">Shop <span style="color:#f80091;">Trendy</span> Products</h1>
+    <p class="hero-desc" style="font-size:1.2rem; color:#555;">Discover the latest in beauty and fashion. Handpicked for you!</p>
+  </section>
+
+  <!-- Product list will be loaded here -->
+  <section class="product-list creative-product-list" id="product-list">
+    <!-- Products will be loaded by JavaScript -->
+  </section>
+
+  <footer class="footer" style="text-align:center; padding:24px 0; color:#fff; background:linear-gradient(90deg,#4caf50 60%,#f80091 100%); border-radius:24px 24px 0 0; margin-top:40px;">
+    &copy; 2025 MyShop. All Rights Reserved.
+  </footer>
+
+  <script>
+    fetch('http://localhost:3000/api/products')
+      .then(res => res.json())
+      .then(products => {
+        const container = document.getElementById('product-list');
+        container.innerHTML = '';
+        products.forEach(product => {
+          container.innerHTML += `
+            <div class="product-card creative-card">
+              <img src="${product.image}" alt="${product.name}" style="width:100%; border-radius:18px 18px 0 0;">
+              <div style="padding:18px;">
+                <h3>${product.name}</h3>
+                <p>${product.description || ''}</p>
+                <p><strong>$${product.price ? product.price.toFixed(2) : ''}</strong></p>
+                <button class="add-to-cart creative-btn">Add to Cart</button>
+              </div>
+            </div>
+          `;
+        });
+      })
+      .catch(() => {
+        document.getElementById('product-list').innerHTML = '<p style="color:red;">Failed to load products.</p>';
+      });
+  </script>
+</body>
+</html>
